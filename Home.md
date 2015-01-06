@@ -1,5 +1,7 @@
 Welcome to the ChatSystem wiki!
 
+This chat is implemented by Jules Cantegril.
+
 You can see the wikiSDD at this link [WikiSDD](https://github.com/Name-less/ChatSystem/wiki/SDD)
 
 You can see the wikiSRS at this link [WikiSRS](https://github.com/Name-less/ChatSystem/wiki/SRS)
