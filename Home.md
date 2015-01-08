@@ -9,3 +9,5 @@ You can see the wikiSDD at this link [WikiSDD](https://github.com/Name-less/Chat
 You can see the wikiSRS at this link [WikiSRS](https://github.com/Name-less/ChatSystem/wiki/SRS)
 
 You can understand how seeing the java doc at this link [javaDoc](https://github.com/Name-less/ChatSystem/wiki/JavaDoc)
+
+Here is the link to the  [JAR file](https://github.com/Name-less/ChatSystem/releases)
