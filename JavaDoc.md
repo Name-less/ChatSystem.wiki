@@ -1,0 +1,1 @@
+To see the java doc, go on the doc folder after cloning my project and launch the index.html file with you navigator.
