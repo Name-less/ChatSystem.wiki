@@ -1,0 +1,1 @@
+To launch my app, you can use the Jar file avaible in the release link, above the last push.
